@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.orbit/
+.env*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+test-results/
+playwright-report/
+next-env.d.ts
+*.log
+*.pem
+*.key
+*.dump
+*.orbit
+*.zip
+!示例成品/Design Radar - Copilot 轮播图.zip

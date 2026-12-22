@@ -1,0 +1,27 @@
+# Only include project inputs. In particular, never send the local .orbit database to Docker.
+**
+!package.json
+!package-lock.json
+!tsconfig.json
+!next.config.mjs
+!postcss.config.mjs
+!app/
+!app/**
+!public/
+!public/**
+!lib/
+!lib/**
+!data/
+data/**
+!data/initial.json
+!scripts/
+scripts/**
+!scripts/backup.ts
+!scripts/worker.ts
+**/.env*
+**/.orbit/**
+**/.DS_Store
+**/*.pem
+**/*.key
+**/*.dump
+**/*.orbit

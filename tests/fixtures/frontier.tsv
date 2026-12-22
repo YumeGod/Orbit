@@ -1,0 +1,123 @@
+# AI-authored synthetic examples with provisional AI labels. Human review pending.
+# 1 = actionable for a developer account covering AI programming tools, 0 = unrelated, speculative, marketing, or funding.
+# label<TAB>headline<TAB>excerpt
+1	Copilot CLI 增加离线工作区索引	开发者可在不联网的情况下更新本地代码索引，并用命令查看命中路径。
+1	Agent review now annotates patches in GitHub	Enable the new coding agent in repository settings to try inline pull request checks.
+1	新一代本地代码补全支持 Rust 项目	工具作者公开了本地模型加载脚本、内存用量和编译命令。
+1	OpenAI 发布新的编程模型 API	开发者可在 API 中启用结构化工具调用，并在代码审查工作流中设置成本上限。
+1	Claude Code adds agent teams	Developers can try parallel branch review with an opt-in CLI flag and inspect task results.
+1	IDE 内的开源智能体支持增量测试	每次补丁后可仅运行受影响的单测，项目附有基准和可复现示例。
+1	Gemini CLI ships new MCP server hooks	The release adds permission controls for agent tools and a dry-run workflow.
+1	开发团队公开 AI 编程助手的回归评测集	仓库包含测试入口、失败样例和各语言的回归趋势，可直接加入 CI。
+1	新版本 VS Code 可以脱网使用 AI 代码补全	开发者需要在本地预先下载模型并指定索引目录。
+1	Claude の新しいコード支援モデルを公開	エディタ内のコーディングを利用するための API とサンプルが追加された。
+1	Copilot 代码审查可自定义项目规则	团队可在仓库内配置检查项，并查看每条警告对应的文件位置。
+1	轻量模型开源，适合边缘设备生成代码	作者公布了模型权重、编辑器示例和代码生成测试数据。
+1	Coding agents get isolated local environments	This tool lets developers review changes and reset the sandbox between runs.
+1	用 GPT 在本地构建单元测试建议器	作者公开最小仓库，给出生成测试、运行测试和报告覆盖率的命令。
+1	OpenAI SDK introduces typed tool results	Use a schema to validate coding agent replies before running changes in your workflow.
+1	Copilot adds project-wide rename previews	The new IDE feature previews all edits and tests before accepting the agent patch.
+1	开发者可在终端运行多模型代码评审	开源项目允许同时接入多家推理 API，并展示模型的逐行建议。
+1	Agent 自动修复新增可撤销操作	最新 CLI 可逐条查看文件变化并回退指定修改。
+1	IDEプラグインがコード生成用のモデル選択に対応	開発者はプロジェクトごとに Claude または Gemini を利用できる。
+1	Tool-use replay arrives in the AI IDE	Developers can rerun failed agent calls with the same project fixture to debug integrations.
+1	GitHub Copilot 发布团队用量 API	组织可以把代码助手的每日用量与内部项目成本关联起来。
+1	开源代码智能体新增 Python 解释器	项目支持将测试输出返回智能体，自动生成下一轮修改建议。
+1	Google expands Gemini coding tools to Android Studio	The update includes a workflow for previewing layout and unit-test changes.
+1	开发者公开可复现的模型延迟对比	样例项目演示如何在编辑器中比较代码补全的首字耗时和完整生成时长。
+1	AI 编程插件支持按文件禁用上下文	团队可用仓库配置文件限制哪些文件会被作为模型输入。
+1	Agent CLI adds local task checkpoints	Use the checkpoint command to inspect, resume or undo a failed code migration.
+1	OpenAI 发布可缓存的函数调用示例项目	开发人员能运行该示例比较重复测试任务的请求成本。
+1	Copilot のチャットにコード変更の比較画面を追加	開発者は提案された修正をファイルごとに適用できる。
+1	MCP 启动器提供多仓库隔离	开发者可以给不同项目分配独立的工具清单和连接配置。
+1	CLI 新增代码仓库语义搜索接口	本地索引可以把搜索片段传给 Claude 或其他代码模型，并记录引用文件。
+1	Claude API gets first-party editor integration	The release includes an example extension to request context-aware patches.
+1	AI コーディング支援の料金計算ツールを公開	モデル別の利用回数と入力の長さから開発者の費用を計算できる。
+1	项目维护者开放模型补丁评估脚本	脚本可比较 GPT 和 Claude 的输出，检查能否编译、通过测试并保留接口兼容性。
+1	New agent SDK exposes typed event streams	Developers can add live task timelines and error detection to editor tools.
+1	VS Code 里可以本地运行轻量代码模型	项目提供安装指南、配置示例与内存占用数据。
+1	AI 编程助手支持企业镜像源	组织可以设定扩展更新地址，并统一审计编程工具调用记录。
+1	Introducing Gemini Code Assist batch reviews	Try the CLI to review multiple branches and export proposed code changes.
+1	开源智能体为代码生成增加许可证检查	提交前可运行扫描命令，查看需要重新确认的片段与来源文件。
+1	Copilot supports custom test commands	Set your repository's test command and let the coding agent run it after each change.
+1	AI 编辑器开放扩展 API	开发者能编写新的上下文提供器、模型路由和测试结果面板。
+1	Claude Code 支持远程开发容器	新增连接设置让开发者在隔离环境运行工具并检查依赖。
+1	GPT 工具调用增加并行任务上限配置	官方 SDK 新增并发控制参数，示例展示如何限制并行代码生成请求。
+1	IDE 的智能体会话支持跨设备继续	开发人员可从手机查看远程构建结果，并让智能体继续修复失败测试。
+1	開発者向けにモデルの評価データを公開	AI コーディングの正答率と実行時間を確認できるテストが配布された。
+1	新型代码代理支持执行前预检	团队可配置允许执行的命令，并预览智能体准备提交的文件。
+1	编程模型引入逐行引用能力	最新 API 能标记代码建议引用的项目文件和具体行号。
+1	Agent mode adds pull request templates	Developers can configure a reusable description format and automated test summary.
+1	OpenAI SDK 发布测试替身	开发者可录制和回放模型调用，在离线环境中调试应用。
+1	Rust 版 MCP 工具集正式开源	包内提供接入编程助手、加载本地索引和注册工具的完整示例。
+1	模型路由器增加按任务分配策略	可将短补全转到本地模型，将跨文件重构交给云端代码助手。
+1	AI IDE adds safe rollback for generated edits	The feature lets developers inspect each proposed patch and restore previous files.
+1	Gemini 新增跨文件补全	编辑器现在可同时读取实现与测试文件，并给出配套修改。
+1	开源项目把终端日志接入编码助手	维护者提供了命令行适配器和日志匿名化配置示例。
+1	AI developer toolkit supports recorded evaluations	Use a local fixture to test code generation prompts before changing production workflows.
+1	CLI で複数のエージェントを管理できるようになった	開発者はタスクごとに別の作業ディレクトリを指定できる。
+1	Claude 扩展支持在提交前检查类型	项目可配置类型检查命令，并将失败原因返回模型以供修复。
+1	Copilot 开放企业策略诊断命令	管理员可以查看代码模型为何被禁用，并导出项目诊断信息。
+1	Model SDK publishes structured code patches	The API returns a list of edits and test descriptions that developers can validate locally.
+1	开源智能体接入代码浏览器	用户可以在搜索结果中跳转到引用位置，并选择需要提交给模型的代码。
+1	编程助手新增自定义工具目录	开发者可以通过 MCP 注册私有构建工具，并设置每个项目的授权范围。
+0	云端相册上线 AI 旅行滤镜	手机用户可选不同季节的照片模板，生成个性化旅行纪念相册。
+0	今日汇率简报	主要货币窄幅波动，银行将于下午公布新的挂牌价。
+0	OpenAI 开发者工具创业团队完成融资	投资方看好智能体前景，团队暂未公开产品或测试入口。
+0	体育俱乐部宣布更换主教练	新任教练下周将出席季前说明会。
+0	Gemini 星座今日运势	本周适合重新整理工作计划，关注朋友的近况。
+0	Design teams share new brand typography	The gallery showcases a set of editorial and mobile typography examples.
+0	AI 编程工具年中促销	赞助广告，今天订阅赠送会员周边，活动入口仅对新用户开放。
+0	游戏公司公开角色模型原画	下次更新将推出五位可选角色和全新地图。
+0	Real estate agents discuss spring demand	The regional association reported fewer listings and increased viewings.
+0	本周日本便利店新品	各地门店上架季节限定甜品，顾客可凭会员券优惠购买。
+0	Claude Monet exhibition opens in the city	The museum will extend weekend hours to accommodate visitors.
+0	GitHub 发布办公室搬迁通知	当地团队将于下月迁入新址，前台登记方式相应调整。
+0	开发者社区举办羽毛球联赛	报名并附上所在团队和联系方式，可获得纪念队服。
+0	OpenAI 传闻将租下新办公楼	消息尚未得到证实，报道未涉及模型或产品。
+0	咖啡馆如何运营社交账号	店主分享每周选题和门店摄影的小技巧。
+0	日系新车发布会	本次改款调整车灯和中控屏颜色，定价将在下周公布。
+0	编程模型团队宣布新一轮融资	公司表示资金用于人才招聘，暂无具体产品更新。
+0	GitHub Copilot 使用者线下聚餐	活动只讨论交通安排、就餐地点和签到时间。
+0	独立开发者的付费会员转化故事	作者讨论定价与退订原因，工具是传统记账应用。
+0	Real estate model predicts office occupancy	Economists published a report on urban vacancy patterns.
+0	新游戏平台发布卡牌抽取规则	用户可在设置页查看奖品信息和概率说明。
+0	Word processor adds offline dictionary support	Update the desktop application to install regional language packs.
+0	AI カメラで撮る夜景写真	スマートフォンのカメラを利用して夕焼けを撮影する手順を紹介。
+0	MCP 开发者大会赞助广告	活动面向各地厂商招募赞助商，采购席位可获得品牌曝光。
+0	开源字体推出圆体版本	设计师可从字体仓库获取拉丁字母和日文字符文件。
+0	博物馆公开文物三维模型	线上展厅允许参观者旋转器物并查看工艺说明。
+0	地方通勤线路调整公告	部分车站临时关闭，乘客可在官网查看替代交通方案。
+0	航空公司发布新航线	旅客可在每周三个班次中选择直飞行程。
+0	欢迎订阅本周播客	这一期节目由赞助品牌提供礼品，内容为音乐推荐和听众来信。
+0	Claude Code 新版截图疑似曝光	来源是匿名社交账户，没有可验证的版本、接口或发布日期。
+0	年度摄影展开放报名	参赛者可提交自然景观、人物和建筑三类作品。
+0	商家推出智能家居套装	新设备可控制房间温度与照明，用户须购买专用网关。
+0	OpenAI 发布公益活动回顾	员工志愿者前往社区图书馆协助整理馆藏。
+0	传统数据库发布季度财报	公司收入增长主要来自已有客户续费和企业服务。
+0	Gemini AI 编程插件赞助广告	宣传页承诺提高团队效率，未列出功能或证据。
+0	独立工作室招聘 UI 设计师	职位负责营销页面和活动视觉，远程协作。
+0	线上语言学校开放试听	新课程专注口语练习和课堂反馈，每周两次直播。
+0	代理经纪人服务榜单	行业协会评选出年度活跃的房产经纪人和保险代理人。
+0	Scale model builders release a new kit	The toy includes a collection of miniature scenery accessories.
+0	经典小说影视改编进度公开	制作组已完成勘景，演员人选尚待确定。
+0	机场为贵宾服务增加智能体引导	旅客可以在柜台询问登机口和失物招领位置。
+0	开发者参加公益跑步活动	筹款将用于改善社区图书馆的无障碍设施。
+0	电商平台调整运费	次日达服务将扩大覆盖范围，老用户优惠延续到月底。
+0	AI 画作在拍卖会上成交	收藏家竞拍数字印刷品，拍卖行未公布买方姓名。
+0	银行 App 新增长辈模式	新版首页简化转账入口，放大文字和操作按钮。
+0	今日全球 AI 行业传闻汇总	匿名用户分享多项未经证实的上市计划，没有原始公告。
+0	新款电竞键盘开售	键盘采用热插拔轴体和双色键帽，首批提供三种配色。
+0	美食博客推出家常料理专栏	作者分享适合工作日快速制作的晚餐食谱。
+0	社区志愿者招募公告	活动报名将在下周关闭，参与者需自备饮水和防晒用品。
+0	西班牙建筑师获奖作品赏析	事务所公开了住宅的平面布局和采光设计。
+0	Model train show returns this weekend	Collectors will showcase miniature rail infrastructure and scale replicas.
+0	AI 编程工具市场融资规模上升	研究机构统计了多家初创公司融资轮次，未披露产品功能。
+0	Claude 主题咖啡厅重新开业	店内供应季节限定甜点和果香拿铁。
+0	旅行保险增加延误保障	旅客可在航班延误四小时后通过客服申请赔付。
+0	街区集市周末开放	现场设有旧书、手工作品和独立唱片摊位。
+0	开源办公套件更换启动图	本次更新只涉及启动画面和窗口图标，没有开发功能变化。
+0	日语听力教材新版上市	该系列适合中级学习者，配有练习册和原声音频。
+0	本地艺术画廊推出设计讲座	讲者将分享印刷色彩和排版网格的实操经验。
+0	资金流向与科技公司估值变化	本周报告关注二级市场交易量和投资人情绪。
+0	酒店集团更新会员权益	预订高等级客房的会员可获得免费早餐和延迟退房。
